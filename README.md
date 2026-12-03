@@ -1,4 +1,4 @@
-# Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared
+# SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks
  This paper has been accpeted by AAAI 2027
 
 ##  Environment
@@ -11,6 +11,7 @@
 
 
 ##  Test
-The model was trained on different datasets, and the fusion weights were different on each dataset.
+- **SGPF fusion weights:** The pretrained fusion weights are dataset-specific and are used for the basic visible-infrared image fusion process in SGPF. Please select the corresponding weights according to the dataset used for testing.
+- **DCFA adapter weights:** The provided adapter weights are used for DCFA-based downstream task adaptation and are specifically designed for the three supported tasks: semantic segmentation (SEG), salient object detection (SOD), and object detection (OD). These weights are only applicable to the corresponding three tasks.
 
 All the model weights will be uploaded successively to [Google Drive Link](https://drive.google.com/drive/folders/10MDt1wdUspynrMCl16u-0eepValm86yp)
