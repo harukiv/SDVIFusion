@@ -17,4 +17,4 @@ First, the shared dictionary and the weights of the coefficient encoding and dec
 ##  Test
 The model was trained on different datasets, and the fusion weights were different on each dataset: MSRS, FLIR, and KAIST.
 
-All the model weights will be uploaded successively to [Google Drive Link](https://drive.google.com/drive/folders/154jeD1NgNDXg8rEMSzNg4He5Vd9-Uc5q?usp=sharing)
+All the model weights will be uploaded successively to [Google Drive Link](https://drive.google.com/drive/folders/10MDt1wdUspynrMCl16u-0eepValm86yp)
