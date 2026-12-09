@@ -1,5 +1,5 @@
 # SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks
- This paper has been accpeted by AAAI 2027
+ This paper has been accpeted by AAAI 2027 [[arxiv](https://arxiv.org/pdf/2612.12813)]
 
 ##  Environment
 - Python >= 3.8
