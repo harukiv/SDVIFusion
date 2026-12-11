@@ -14,7 +14,7 @@
 - mmcv-full == 1.2.7
 - fvcore == 0.1.5
 
-## 🧪 Train
+## 🚀 Train
 SDVIFusion is trained in three stages:
 - **Stage I**: Pseudo-infrared Inference. Train the SGPR network to infer pseudo-infrared features from visible images.
 - **Stage II**: Base Fusion. Train the BaseTCF network using the pretrained SGPR to generate fused images.
