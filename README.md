@@ -14,6 +14,11 @@
 - mmcv-full == 1.2.7
 - fvcore == 0.1.5
 
+## 🧪 Train
+SDVIFusion is trained in three stages:
+- **Stage I**: Pseudo-infrared Inference. Train the SGPR network to infer pseudo-infrared features from visible images.
+- **Stage II**: Base Fusion. Train the BaseTCF network using the pretrained SGPR to generate fused images.
+- **Stage III**: Continual Task Adaptation. Train DCFA to adapt the fusion network to different downstream tasks, including semantic segmentation (SEG), salient object detection (SOD), and object detection (OD).
 
 ## 🧪 Test
 - **SGPF fusion weights:** The pretrained fusion weights are dataset-specific and are used for the basic visible-infrared image fusion process in SGPF. Please select the corresponding weights according to the dataset used for testing.
