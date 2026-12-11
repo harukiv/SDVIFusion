@@ -2,7 +2,8 @@
  This paper has been accpeted by AAAI 2027 [[arxiv](https://arxiv.org/abs/2612.12813)]
 
 <div align=center>
-<img src="https://github.com/harukiv/SDVIFusion/blob/main/overview.png" width="90%">
+ <img src="https://github.com/harukiv/SDVIFusion/blob/main/overview.png" width="90%">
+ <p><em>Overview of the proposed SDVIFusion framework.</em></p>
 </div>
 
 ##  Environment
