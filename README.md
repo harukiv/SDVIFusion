@@ -1,6 +1,10 @@
 # SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks
  This paper has been accpeted by AAAI 2027 [[arxiv](https://arxiv.org/abs/2612.12813)]
 
+<div align=center>
+<img src="https://github.com/harukiv/SDVIFusion/blob/main/overview.png" width="90%">
+</div>
+
 ##  Environment
 - Python >= 3.8
 - PyTorch == 1.8.1 is recommended
