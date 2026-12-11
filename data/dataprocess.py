@@ -10,10 +10,9 @@ import numpy as np
 
 
 class TrainDataset_Stage1(Dataset):
-    def __init__(self, img_path_ir, img_path_vis, img_path_processed, transform=None, crop_size=(128, 128)):
+    def __init__(self, img_path_ir, img_path_vis, transform=None, crop_size=(128, 128)):
         self.img_path_ir = img_path_ir
         self.img_path_vis = img_path_vis
-        self.img_path_processed = img_path_processed
         self.transform = transform
         self.crop_size = crop_size
 
@@ -34,10 +33,8 @@ class TrainDataset_Stage1(Dataset):
 
         img_path_ir = os.path.join(self.img_path_ir, img_name)
         img_path_vis = os.path.join(self.img_path_vis, img_name)
-        img_path_processed = os.path.join(self.img_path_processed, img_name)
 
         image_ir = Image.open(img_path_ir).convert('L')
-        image_processed = Image.open(img_path_processed).convert('L')
         image_vis = Image.open(img_path_vis).convert('RGB')
 
         image_vis_ycbcr = image_vis.convert('YCbCr')
@@ -54,29 +51,24 @@ class TrainDataset_Stage1(Dataset):
         crop_box = (crop_x, crop_y, crop_x + crop_w, crop_y + crop_h)
 
         image_ir = image_ir.crop(crop_box)
-        image_processed = image_processed.crop(crop_box)
         image_vis = image_vis.crop(crop_box)
         image_vis_y = image_vis_y.crop(crop_box)
 
         if self.transform is not None:
             image_ir = self.transform(image_ir)
-            image_processed = self.transform(image_processed)
             image_vis_rgb = self.transform(image_vis)
             image_vis_y = self.transform(image_vis_y)
         else:
             to_tensor = transforms.ToTensor()
             image_ir = to_tensor(image_ir)
-            image_processed = to_tensor(image_processed)
             image_vis_rgb = to_tensor(image_vis)
             image_vis_y = to_tensor(image_vis_y)
 
         image_ir = image_ir[:1, :, :]
-        image_processed = image_processed[:1, :, :]
         image_vis_y = image_vis_y[:1, :, :]
 
         return {
             "ir": image_ir,
-            "processed": image_processed,
             "vis_rgb": image_vis_rgb,
             "vis_y": image_vis_y,
             "name": img_name
